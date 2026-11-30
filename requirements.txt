@@ -1,0 +1,11 @@
+fastapi>=0.104.1
+uvicorn>=0.24.0
+pymilvus==2.6.0
+apscheduler>=3.10.4
+atlassian-python-api>=3.41.0
+langchain==1.2.12
+langchain-community>=0.4.1
+python-dotenv>=1.0.0
+sentence-transformers>=2.2.2
+pydantic>=2.4.2
+openai>=1.6.1
